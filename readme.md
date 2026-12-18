@@ -1,3 +1,4 @@
+![Rezwan Hossain Prince](banner.svg)
 
 ```text
 ┌──(prince㉿g0df4th3r)-[~]
