@@ -8,7 +8,3 @@ CSE Undergraduate student at Eastern University, Founder of VYQENT
 
 ● System Online
 ```
-
-
-
-
